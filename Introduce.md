@@ -30,5 +30,11 @@ Netty 是一个非阻塞(NIO)客户端服务端框架，它可以快速的进行
 ## 安全
 * 完整的SSL / TLS和StartTLS支持
 
+## Netty的使用场景
+1. 作为RPC通讯的框架，通讯的协议，通讯的库，实现远程过程的调用，基于Socket方式
+2. 作为长连接的服务器，基于WebSocket，实现客户端和服务端之间的长连接通信
+3. 作为HTTP的服务器，类似与Jetty，Tomcat这种Servlet容器，只是Netty在充当HTTP的服务器时，它采用的编程模型并不是基于Servlet的规范，原因是Netty并没有实现Servlet的接口，Servlet的实现，Netty有自己的实现方式
+
+
 
 附录：[Netty official website](http://netty.io)
