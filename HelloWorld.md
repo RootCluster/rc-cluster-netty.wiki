@@ -67,7 +67,7 @@ protected void channelRead0(ChannelHandlerContext ctx, HttpObject msg) throws Ex
 }
 ```
 
-## Netty程序写好流程
+## Netty程序编写步骤
 1. 定义好父子的（bossGroup：获取链接,workerGroup：真正来处理链接）线程组（EventLoopGroup）,服务器启动时关联一个处理器处理器类似Initializer这样的处理器
 2. Initializer定义好自定义的或Netty本身提供的ChannelHandler通道处理器,在initChannel中自定义添加若干个处理器
 3. 实现自定义处理器ChannelHandler中特定的回调方法
