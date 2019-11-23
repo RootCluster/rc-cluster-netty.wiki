@@ -1,4 +1,4 @@
-Welcome to the rc_netty wiki!
+Welcome to the rc-cluster-netty wiki!
 
 * * [ ] Netty介绍
 * * [ ] Netty架构实现
